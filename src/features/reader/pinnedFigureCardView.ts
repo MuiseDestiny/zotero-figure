@@ -9,7 +9,7 @@ import {
 } from "../../domain/pinnedFigureCard";
 
 const CARD_MARGIN = 12;
-const MAX_SCALE = 3;
+const MAX_SCALE = 6;
 const MIN_SCALE = 0.35;
 const FALLBACK_WIDTH = 320;
 const DRAG_THRESHOLD = 3;
